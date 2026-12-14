@@ -30,24 +30,39 @@ class Rohan:
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
  
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" alt="python,cpp,js,html,css" />
- 
-**AI / ML / Computer Vision**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="pytorch,tensorflow,opencv,sklearn" /><br/>
-<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
-<img src="https://img.shields.io/badge/LLM_+_RAG-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Reinforcement_Learning-FF6F00?style=flat-square"/>
- 
-**Software Developement**<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,fastapi,firebase,mysql&theme=dark" alt="react,tailwind,nodejs,fastapi,firebase,mysql" /><br/>
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
- 
-**DevOps & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,cloudflare&theme=dark" alt="docker,git,github,githubactions,cloudflare" />
+<table>
+  <tr>
+    <td valign="middle"><b>Languages</b></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" alt="python,cpp,js,html,css" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><b>AI / ML / Computer Vision</b></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="pytorch,tensorflow,opencv,sklearn" /><br/>
+      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
+      <img src="https://img.shields.io/badge/LLM_+_RAG-8A2BE2?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Reinforcement_Learning-FF6F00?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><b>Software Development</b></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,fastapi,firebase,mysql&theme=dark" alt="react,tailwind,nodejs,fastapi,firebase,mysql" /><br/>
+      <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><b>DevOps & Cloud</b></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,cloudflare&theme=dark" alt="docker,git,github,githubactions,cloudflare" />
+    </td>
+  </tr>
+</table>
  
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
