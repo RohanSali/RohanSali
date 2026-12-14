@@ -1,27 +1,30 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hey%2C%20I'm%20Rohan%20Sali%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20•%20Builder%20•%20Team%20Lead&descAlignY=60&descSize=17" width="100%" alt="header" />
- 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hey%2C%20I%20am%20Rohan%20Sali&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Data%20Science%20Engineer%20-%20Builder%20-%20Team%20Lead&descAlignY=60&descSize=17" width="100%" alt="header" />
+
 <a href="https://www.rohansali.online">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=Teaching+drones+to+think+%F0%9F%9A%81;Computer+Vision+%2B+Reinforcement+Learning+%F0%9F%A7%A0;Shipping+AI-powered+products+to+production+%F0%9F%9A%80;VIRA+%7C+Nutrio+%7C+Crane+Toolkit+%7C+Parcel+Pilot" alt="Typing SVG" />
 </a>
- 
+
 <br/><br/>
- 
-<a href="https://www.rohansali.online"><img src="https://img.shields.io/badge/🌐_Portfolio-rohansali.online-00D9FF?style=for-the-badge&labelColor=0f2027" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/rohan-sali/"><img src="https://img.shields.io/badge/LinkedIn-rohan--sali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://komarev.com/ghpvc/?username=RohanSali&label=Profile%20Views&color=00D9FF&style=for-the-badge&labelColor=0f2027" alt="Profile views"/>
- 
+
+<p>
+  <a href="https://www.rohansali.online"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/rohan-sali/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:rohansali31@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://www.credly.com/users/rohan-sali.e91f65cb"><b>Credly</b></a>
+</p>
+
 </div>
- 
+
 <br/>
- 
+
 <!-- ===================== ABOUT ===================== -->
 ## 🧑‍💻 About Me
- 
-I'm a **Final year B.E. student in Artificial Intelligence & Data Science** at *Dr. D. Y. Patil Institute of Engineering, Management & Research (Pune)*, with a **9.70 / 10 CGPA**. I build intelligent, end-to-end systems that solve real-world problems, from drones that verify threats to cranes that keep workers safe to apps that decode food labels. I'm comfortable owning the whole stack: model, backend, UI and deployment pipeline.
- 
+
+I'm a **3rd-year B.E. student in Artificial Intelligence & Data Science** at *Dr. D. Y. Patil Institute of Engineering, Management & Research (Pune)*, with a **9.70 / 10 CGPA**. I build intelligent, end-to-end systems that solve real-world problems, from drones that verify threats to cranes that keep workers safe to apps that decode food labels. I'm comfortable owning the whole stack: model, backend, UI and deployment pipeline.
+
 ```python
 class Rohan:
     name       = "Rohan Sali"
@@ -34,46 +37,62 @@ class Rohan:
     speaks     = ["English", "Hindi", "Marathi", "German (learning)"]
     open_to    = "Internships, collaborations & cool AI projects 🤝"
 ```
- 
+
 > 💡 *Curious by nature. I validate every idea by actually building it.*
- 
+
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
- 
+
 <div align="center">
- 
-**Languages**
- 
-<img src="https://skillicons.dev/icons?i=python,cpp,kotlin,js,html,css&theme=dark" alt="languages" />
- 
-**AI / ML / Computer Vision**
- 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" alt="ai-ml" />
- 
-**Web, Backend & Cloud**
- 
-<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,fastapi,dotnet,firebase,mongodb,mysql&theme=dark" alt="web" />
- 
-**DevOps, Hardware & Tools**
- 
-<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,cloudflare,arduino,ros,unity,git,github,vscode,jupyter,powerbi&theme=dark" alt="tools" />
- 
-<br/>
- 
-<img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black"/>
-<img src="https://img.shields.io/badge/RAG_+_VectorDB-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
- 
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <b>🧠 AI / ML / Computer Vision</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark&perline=8" alt="pytorch,tensorflow,opencv,sklearn,numpy,pandas" /><br/>
+      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
+      <img src="https://img.shields.io/badge/LLM_+_RAG-8A2BE2?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Reinforcement_Learning-FF6F00?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <b>💻 Languages</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,cpp,kotlin,js,html,css&theme=dark&perline=8" alt="python,cpp,kotlin,js,html,css" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <b>🌐 Web & Mobile</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,kotlin&theme=dark&perline=8" alt="react,tailwind,nodejs,kotlin" /><br/>
+      <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <b>⚙️ Backend & Data</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=fastapi,dotnet,firebase,mongodb,mysql&theme=dark&perline=8" alt="fastapi,dotnet,firebase,mongodb,mysql" /><br/>
+      <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
+      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <b>🚢 DevOps & Cloud</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,cloudflare,git,github&theme=dark&perline=8" alt="docker,githubactions,nginx,cloudflare,git,github" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <b>🤖 Robotics & Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=arduino,ros,unity,vscode,jupyter,powerbi&theme=dark&perline=8" alt="arduino,ros,unity,vscode,jupyter,powerbi" />
+    </td>
+  </tr>
+</table>
+
 </div>
- 
+
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
- 
+
 <div align="center">
- 
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -157,109 +176,49 @@ class Rohan:
     </td>
   </tr>
 </table>
- 
+
 </div>
- 
-### 🔍 Under the hood: how VIRA reduces false alarms
- 
-```mermaid
-flowchart LR
-    A[📹 CCTV Network] -->|flags anomaly| B{Inference Engine}
-    B -->|low confidence| X[Ignored]
-    B -->|suspected threat| C[🚁 Drone dispatched]
-    C --> D[Two-stage filtered inference<br/>+ RL-based navigation]
-    D -->|confirmed| E[🚨 Verified alert<br/>to control room]
-    D -->|not confirmed| F[✅ False alarm dismissed]
-    E -.->|FastAPI real-time link| G[Control Center]
-```
- 
+
 <details>
 <summary><b>✨ More things I've built</b></summary>
 <br/>
- 
+
 - 🌱 [**Pure Change**](https://www.purechange.in/): a live, production AI SaaS for habit tracking and behavioural improvement (React, Node, Firebase, Razorpay subscriptions, GenAI, RBAC). Co-built end to end in a 2-person team.
 - ✋ [**Math-using-Hand-Gestures**](https://github.com/RohanSali/Math-using-Hand-Gestures): do math in the air with OpenCV + MediaPipe
 - 🎾 [**Tennis-Analysis-System**](https://github.com/RohanSali/Tennis-Analysis-System): computer-vision analysis of tennis matches
 - 📊 [**IBM-DS-Course-Projects**](https://github.com/RohanSali/IBM-DS-Course-Projects): data science notebooks from the IBM program
- 
+
 </details>
- 
-<!-- ===================== EXPERIENCE ===================== -->
-## 💼 Experience
- 
-**Web Developer Intern · Techjar Technologies** *(Sep - Nov 2025, Pune)*
-- 🎙️ Built **InterviewBot**: a React.js interview automation platform with TTS/STT and GPT-driven dynamic question generation, backed by Snowflake
-- 🔐 Engineered the backend for a secure **Virtual Data Room** with RBAC, audit logs and full file lifecycle management
-- 📊 Built Power BI dashboards for financial data and a Streamlit OCR app that digitises handwritten logs into structured formats
- 
-## 🗺️ Build Log
- 
-```text
-2024 Nov ─ Parcel Pilot ········ autonomous fleet platform (FastAPI, RL, Unity, Arduino)
-2025 Feb ─ Crane Toolkit ······· 3D vision for tower cranes → PBL 2025 winner 🏆
-2025 Jul ─ Pure Change ········· AI SaaS, live in production
-2025 Aug ─ VIRA ················ CCTV + drone threat validation → Smart India Hackathon
-2025 Sep ─ Techjar internship ·· InterviewBot, VDR backend, OCR + Power BI
-2026 Jun ─ Winking Snake RL ···· DQN vs PPO playground
-2026 Sep ─ Nutrio ·············· AI food label analyzer (ongoing) 🔨
-2026 Oct ─ AttendMyEvent ······· event discovery + full CI/CD
-```
- 
-## 🏆 Highlights
- 
-| | |
-|---|---|
-| 🥇 | **PBL 2025**: Department-level winner (1st Prize) |
-| 🥇 | **Avishkar 2025**: won the institute round with VIRA, qualified for zonal level |
-| 🚀 | **Smart India Hackathon 2025**: led a 6-member team |
-| 🔟 | **Top 10 of 500+ teams** at CodeAlpha 24-hr Hackathon (VIT), where VIRA's first prototype was born |
-| 🎤 | Runner-up, *Battle of Wits* debate competition |
-| 🎪 | Event Lead, *Nakshatra 4.0*: planned and ran "Desi Squid Game" end to end |
- 
-## 🎓 Certifications
- 
-[![ML](https://img.shields.io/badge/ML_Specialization-DeepLearning.AI-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
-[![RL](https://img.shields.io/badge/RL_Specialization-University_of_Alberta-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
-[![IBM ML](https://img.shields.io/badge/ML_Professional_Certificate-IBM-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
-[![IBM DS](https://img.shields.io/badge/Data_Science_Professional-IBM-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
-[![GenAI](https://img.shields.io/badge/GenAI_LangChain_&_HuggingFace-Udemy-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
-[![CV](https://img.shields.io/badge/Modern_Computer_Vision_OpenCV-Udemy-00D9FF?style=flat-square)](https://www.credly.com/users/rohan-sali.e91f65cb)
- 
+
 <!-- ===================== STATS ===================== -->
 ## 📊 GitHub Stats
- 
+
 <div align="center">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RohanSali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohanSali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
- 
-<br/>
- 
+
 <img src="https://streak-stats.demolab.com?user=RohanSali&theme=tokyonight&hide_border=true" alt="streak" />
- 
+
 </div>
- 
+
 <!-- Optional contribution snake (needs a GitHub Action)
 <div align="center">
   <img src="https://raw.githubusercontent.com/RohanSali/RohanSali/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 </div>
 -->
- 
+
 <!-- ===================== CONNECT ===================== -->
 ## 🤝 Let's Connect
- 
+
 <div align="center">
- 
+
 <a href="https://www.rohansali.online"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
 <a href="https://www.linkedin.com/in/rohan-sali/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:rohansali31@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.credly.com/users/rohan-sali.e91f65cb"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/></a>
- 
+
 <br/><br/>
- 
+
 <i>⭐ If something here caught your eye, drop a star. It makes my day!</i>
- 
+
 </div>
- 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
- 
