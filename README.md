@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
-# Rohan Sali
+# Hi! I am Rohan Sali
  
-**AI & Data Science Engineer · Builder · Team Lead**
+**AI & Data Science Engineer**
  
 [Portfolio](https://www.rohansali.online) · [Resume](https://ik.imagekit.io/qzckkwt00/assets/personal/Resume_AIML.pdf) · [LinkedIn](https://www.linkedin.com/in/rohan-sali/) · [Codolio](https://codolio.com/profile/rohansali) · [Email](mailto:rohansali31@gmail.com) · [Credly](https://www.credly.com/users/rohan-sali.e91f65cb)
  
@@ -31,30 +31,23 @@ class Rohan:
 ## 🛠️ Tech Stack
  
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,kotlin,js,html,css&theme=dark" alt="python,cpp,kotlin,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" alt="python,cpp,js,html,css" />
  
 **AI / ML / Computer Vision**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" alt="pytorch,tensorflow,opencv,sklearn,numpy,pandas" /><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="pytorch,tensorflow,opencv,sklearn" /><br/>
 <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
 <img src="https://img.shields.io/badge/LLM_+_RAG-8A2BE2?style=flat-square"/>
 <img src="https://img.shields.io/badge/Reinforcement_Learning-FF6F00?style=flat-square"/>
  
-**Web & Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs&theme=dark" alt="react,tailwind,nodejs" /><br/>
+**Software Developement**<br/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,fastapi,firebase,mysql&theme=dark" alt="react,tailwind,nodejs,fastapi,firebase,mysql" /><br/>
 <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
- 
-**Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,dotnet,firebase,mongodb,mysql&theme=dark" alt="fastapi,dotnet,firebase,mongodb,mysql" /><br/>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
 <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
 <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
  
 **DevOps & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,cloudflare,git,github&theme=dark" alt="docker,githubactions,nginx,cloudflare,git,github" />
- 
-**Robotics & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=arduino,ros,unity,vscode,jupyter,powerbi&theme=dark" alt="arduino,ros,unity,vscode,jupyter,powerbi" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,cloudflare&theme=dark" alt="docker,git,github,githubactions,cloudflare" />
  
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
@@ -177,6 +170,4 @@ class Rohan:
 ## 🤝 Let's Connect
  
 [Portfolio](https://www.rohansali.online) · [Resume](https://ik.imagekit.io/qzckkwt00/assets/personal/Resume_AIML.pdf) · [LinkedIn](https://www.linkedin.com/in/rohan-sali/) · [Codolio](https://codolio.com/profile/rohansali) · [Email](mailto:rohansali31@gmail.com) · [Credly](https://www.credly.com/users/rohan-sali.e91f65cb)
- 
-*⭐ If something here caught your eye, drop a star.*
  
